@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ron Jedrick Sabado</h1>
-<h3 align="center">## Description This project demonstrates practical cloud networking and cloud operations skills by designing, deploying, and operating AWS infrastructure with a focus on security, automation, and observability.</h3>
+<h3 align="center">This project demonstrates practical cloud networking and cloud operations skills by designing, deploying, and operating AWS infrastructure with a focus on security, automation, and observability.</h3>
 
 - 🌱 I’m currently learning **AWS Services, GCP, Bash, Python**
 
